@@ -1,20 +1,20 @@
 {
-  "name": "nytorch",
-  "package": "nytorch",
-  "version": "1.0.0",
-  "title": "مكتبة nytorch — مكتبة nytorch للغة APL للغة APL",
-  "description": "مكتبة nytorch للغة APL. كلمات عربية للغة APL تلف حزمة nytorch.",
-  "entry": "nytorch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nytorch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nytorch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nytorch"
+ "name": "nytorch",
+ "package": "nytorch",
+ "version": "1.0.0",
+ "title": "مكتبة nytorch للغة APL",
+ "description": "مكتبة nytorch للغة APL. كلمات عربية للغة APL تلف حزمة nytorch.",
+ "entry": "nytorch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nytorch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nytorch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nytorch"
 }
