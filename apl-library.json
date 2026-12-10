@@ -3,7 +3,7 @@
  "package": "nytorch",
  "version": "1.0.0",
  "title": "مكتبة nytorch للغة APL",
- "description": "مكتبة nytorch للغة APL. كلمات عربية للغة APL تلف حزمة nytorch.",
+ "description": "عمليات الجزيئات على PyTorch بأسماء عربية: الوحدات والمحدّثات.",
  "entry": "nytorch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
